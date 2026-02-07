@@ -1,0 +1,103 @@
+export const resume = {
+  name: 'John Paul Frace',
+  title: 'Full Stack Developer',
+  email: 'johnpaulfrace@gmail.com',
+  phone: '09164652448',
+  profileImage: '/profile.png',
+  links: {
+    linkedin: '',
+    github: '',
+  },
+  summary: `Accomplished Full Stack Developer with 11+ years of experience designing, developing, and modernizing Windows and web applications. Delivered multiple enterprise systems including record management, HRIS, enrollment, and accounting solutions. Expert in VB.NET, C#.NET, PHP, Laravel, CodeIgniter, and Nuxt.js, with strong skills in MySQL, MariaDB, JasperSoft, and Stimulsoft. Experienced in full-stack development, database management, reporting, system implementation, and technical support. Adept at modernizing legacy systems, collaborating in Agile and Scrum environments, and working effectively in remote and distributed teams.`,
+  keyStrengths: [
+    'Designing and implementing Windows and web applications from scratch',
+    'Database optimization and management (MySQL, MariaDB, SQL)',
+    'Reporting tools expertise (Jaspersoft, Stimulsoft)',
+    'Managing full-stack development lifecycle and technical documentation',
+    'Adapting workflows for remote teams and agile processes',
+  ],
+  experience: [
+    {
+      role: 'Full Stack Developer',
+      company: 'Prince Technologies Corporation',
+      period: 'March 2012 – Present',
+      bullets: [
+        'Designed, developed, and maintained Windows and web applications using VB.NET, C#.NET, PHP, Laravel, CodeIgniter, and Nuxt.js, and jQuery.',
+        'Built and optimized backend services and REST APIs integrated with MySQL and MariaDB.',
+        'Developed responsive front-end interfaces to improve internal and client-facing systems.',
+        'Managed databases including schema design, query optimization, backups, and performance tuning.',
+        'Produced comprehensive technical documentation, system manuals, and deployment guides.',
+        'Collaborated with team members and adapted development processes for remote workflows.',
+      ],
+      achievements: [
+        'Delivered multiple enterprise systems, modernizing legacy platforms.',
+        'Optimized reporting and data retrieval processes.',
+        'Mentored junior developers on best practices and Agile methodologies.',
+      ],
+    },
+  ],
+  education: [
+    {
+      degree: "Bachelor's Degree in Information Technology (BSIT)",
+      school: 'University of Saint Louis Tuguegarao',
+      period: '2006 – 2010',
+    },
+  ],
+  skills: {
+    'Programming & Frameworks': ['VB.NET', 'C#.NET', 'PHP', 'Laravel', 'CodeIgniter', 'Nuxt.js', 'jQuery'],
+    'Database & Reporting': ['MySQL', 'MariaDB', 'JasperSoft', 'Stimulsoft'],
+    'Tools & Processes': ['Git', 'API Development & Integration', 'System Documentation', 'Deployment', 'Troubleshooting'],
+    'Other Expertise': ['Full Stack Development (Web & Windows)', 'Implementation & Technical Support', 'Agile & Scrum Methodologies', 'Remote Work Adaptability'],
+  },
+  tools: [
+    { category: 'IDEs & Editors', items: ['Visual Studio', 'VS Code'] },
+    { category: 'Version Control', items: ['Git', 'GitHub'] },
+    { category: 'Databases', items: ['MySQL', 'MariaDB', 'SQL Server'] },
+    { category: 'Reporting Tools', items: ['Jaspersoft', 'Stimulsoft'] },
+    { category: 'Project Management', items: ['Agile/Scrum Boards'] },
+    { category: 'Web Technologies', items: ['HTML', 'CSS', 'JavaScript', 'jQuery', 'Vue.js/Nuxt.js'] },
+  ],
+  projects: [
+    {
+      name: 'Record Management System',
+      type: 'Windows Application',
+      methodology: 'Agile',
+      description: 'Sole developer using C#.NET, implementing document recording, indexing, search, and retrieval features. Designed and optimized SQL database schema. Produced complete system documentation for maintenance and user training.',
+      tech: ['C#.NET', 'SQL'],
+    },
+    {
+      name: 'Enrollment System',
+      type: 'Web Application',
+      methodology: 'Agile',
+      description: 'Full Stack Developer using PHP and Laravel with MariaDB. Implemented enrollment workflows, user access controls, and database modules. Generated operational reports using JasperSoft. Contributed to deployment, user onboarding, and technical support. Improved system efficiency and reporting turnaround for academic operations.',
+      tech: ['PHP', 'Laravel', 'MariaDB', 'JasperSoft'],
+    },
+    {
+      name: 'Accounting System',
+      type: 'Windows Application',
+      methodology: 'Agile',
+      description: 'Built Windows-based Accounting System using VB.NET. Designed SQL database, developed reports with Stimulsoft, and produced documentation. Led implementation, deployment, and technical support. Enhanced financial reporting accuracy.',
+      tech: ['VB.NET', 'SQL', 'Stimulsoft'],
+    },
+    {
+      name: 'Human Resource Information System',
+      type: 'Web Application',
+      methodology: 'Agile',
+      description: 'Full Stack Developer using PHP and CodeIgniter with MariaDB. Developed HR modules, backend services, and reports with JasperSoft. Supported system implementation, deployment, and technical assistance. Improved HR operations and reporting accuracy.',
+      tech: ['PHP', 'CodeIgniter', 'MariaDB', 'JasperSoft'],
+    },
+    {
+      name: 'Accounting System (Web Upgrade)',
+      type: 'Web Application Upgrade',
+      methodology: 'Scrum',
+      description: 'Upgraded legacy Windows Accounting System to web-based application using Laravel (backend) and Nuxt.js (frontend) with MariaDB. Developed full-stack modules, APIs, and generated financial reports. Participated in deployment, onboarding, and ongoing technical support. Applied Scrum methodology for project management and development.',
+      tech: ['Laravel', 'Nuxt.js', 'MariaDB'],
+    },
+  ],
+  additional: [
+    'Open to full remote / WFH setup',
+    'Reliable internet connection and dedicated home workspace',
+    'Willing to work flexible hours / different time zones',
+    'Experienced in Agile and Scrum team environments',
+  ],
+}
